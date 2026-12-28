@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "pixydualclash",
+  "version": "${version}",
+  "name": "PIXY DUAL CLASH",
+  "description": "Scripted cinematic 1v1 fight sequence.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.pixy.dualclash.PixyDualClash"],
+    "client": ["dev.pixy.dualclash.client.PixyDualClashClient"]
+  },
+  "mixins": [{ "config": "pixydualclash.client.mixins.json", "environment": "client" }],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
